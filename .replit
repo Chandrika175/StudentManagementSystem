@@ -71,4 +71,4 @@ outputType = "vnc"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "java -cp . --module-path javafx-sdk-18.0.2/lib --add-modules javafx.controls Main"
+args = "java -cp .:sqlite-jdbc.jar --module-path javafx-sdk-18.0.2/lib --add-modules javafx.controls Main"
